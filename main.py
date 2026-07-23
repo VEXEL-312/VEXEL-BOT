@@ -164,4 +164,4 @@ async def setup_shop(interaction: discord.Interaction):
 
 
 # 봇 실행
-bot.run(os.environ.get("DISCORD_BOT_TOKEN"))
+bot.run(os.environ.get(MTUyOTY5NDc1NTA2MjE1MzMwNw.GBP8uA.e9QSTmgTi7DxMuZBQ84y3lK2l5142G3Je42A4I))
